@@ -53,10 +53,9 @@ I turn raw data into clear insights and practical business recommendations.
 
 ## 🤝 Connect
 
-- GitHub: [@Priyanka-Darkad22](https://github.com/Priyanka-Darkad22)
-- LinkedIn: Add your LinkedIn profile URL here
-- Email: Add your professional email address here
-
+- **GitHub:** [@Priyanka-Darkad22](https://github.com/Priyanka-Darkad22)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/priyanka-darkad-730b3a346/)
+- **Email:** [priyankadarkad@gmail.com](mailto:priyankadarkad@gmail.com)
 ---
 
 <div align="center">
