@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data files - avoid committing private or very large datasets
+*.xlsx
+*.xls
+*.csv
+!sample_data.csv
+
+# Power BI / Excel temporary files
+~$*
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
