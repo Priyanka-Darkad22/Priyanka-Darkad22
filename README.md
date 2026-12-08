@@ -4,7 +4,7 @@
 
 ### Aspiring Data Analyst | SQL • Power BI • Excel • Python
 
-I turn raw data into clear insights and practical business recommendations.
+An aspiring Data Analyst with a Bachelor of Engineering degree. I have intermediate knowledge of SQL, Power BI, Excel, and Python. I enjoy analyzing data, creating interactive dashboards, identifying trends, and transforming raw data into meaningful business insights. I'm passionate about learning new technologies and looking for an opportunity to start my career as a Data Analyst.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Priyanka--Darkad22-181717?logo=github)](https://github.com/Priyanka-Darkad22)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Data%20Analytics-2563eb)](#-featured-projects)
